@@ -56,12 +56,16 @@ Ko'k 3D chuqurlik. O'lchami ekranga avtomatik moslashadi va hech qachon qutidan 
 
 Kerak: **Bun 1.4** yoki undan yangisi.
 
+</div>
+
 ```bash
 git clone https://github.com/Khakimov-Studios/Aether-Portfolio.git
 cd Aether-Portfolio
 bun install
 bun run dev
 ```
+
+<div align="center">
 
 | Buyruq | Vazifasi |
 | :---: | :---: |
