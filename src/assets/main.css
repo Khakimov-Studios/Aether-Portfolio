@@ -1,0 +1,149 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ── Ranglar: faqat 3 ta — qora, krem, lime ─────────────────────────── */
+:root {
+  --bg: #efede3;
+  --ink: #121410;
+  --card: #e3e0d3;
+  --line: #d3cfbe;
+  --mute: #5f6355;
+}
+.dark {
+  --bg: #0d0f0b;
+  --ink: #ecebe2;
+  --card: #1a1c18;
+  --line: #22251f;
+  --mute: #8d917f;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-ink: var(--ink);
+  --color-card: var(--card);
+  --color-line: var(--line);
+  --color-mute: var(--mute);
+  --color-lime: #b6f36b;
+  --color-lime-deep: #8fd14a;
+  --color-coal: #0d0f0b;
+  --color-cream: #efe6c6;
+  --color-sky: #4a8ff0;
+  --color-sky-deep: #1d4fa8;
+  --font-pixel: 'Silkscreen', ui-monospace, monospace;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  *, *::before, *::after { min-width: 0; }
+  body {
+    @apply bg-bg font-mono text-ink antialiased transition-colors duration-300;
+  }
+  ::selection {
+    @apply bg-lime text-coal;
+  }
+  ::-webkit-scrollbar { width: 12px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: var(--color-lime); }
+  :focus-visible { outline: 2px solid var(--color-lime); outline-offset: 3px; }
+}
+
+@utility container-x { @apply mx-auto w-full max-w-[1240px] px-5 sm:px-8; }
+@utility section { @apply py-24 sm:py-32; }
+
+/* katakli fon, rasmdagidek */
+@utility grid-bg {
+  background-image:
+    linear-gradient(to right, var(--line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--line) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* kichik bosh harfli monospace yozuv */
+@utility label {
+  @apply font-mono text-[11px] font-medium tracking-wide uppercase;
+}
+
+/* kartalar: to'rtburchak, qattiq "3D" soya */
+@utility card {
+  @apply border border-line bg-card;
+}
+@utility shadow-px {
+  box-shadow: 6px 6px 0 0 var(--color-lime);
+}
+@utility lift {
+  @apply transition-[transform,box-shadow] duration-200 ease-out;
+  &:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 10px 10px 0 0 var(--color-lime);
+  }
+  &:active {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 0 var(--color-lime);
+  }
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 px-5 py-3 font-pixel text-sm uppercase transition-[transform,box-shadow] duration-150 disabled:opacity-60;
+}
+@utility btn-lime {
+  @apply btn bg-lime text-coal;
+  box-shadow: 4px 4px 0 0 #4f7a22;
+  &:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 0 #4f7a22; }
+  &:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 0 #4f7a22; }
+}
+@utility btn-line {
+  @apply btn border-2 border-ink text-ink;
+  &:hover { @apply bg-ink text-bg; }
+}
+
+/* 3D "bo'rtib chiqqan" pikselli matn (ko'k chuqurlik) */
+@utility extrude {
+  text-shadow:
+    0.025em 0.025em 0 var(--color-sky),
+    0.05em 0.05em 0 var(--color-sky-deep),
+    0.075em 0.075em 0 var(--color-sky-deep),
+    0.1em 0.1em 0 #10306b;
+}
+
+/* matn hech qachon qutidan chiqmasin */
+@utility safe-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+@utility chip {
+  @apply border border-line px-2.5 py-1 font-mono text-[11px] font-medium text-mute uppercase;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+/* v-reveal: faqat opacity + transform */
+[data-reveal] {
+  opacity: 0;
+  transform: translate3d(var(--rx, 0), var(--ry, 28px), 0);
+  transition:
+    opacity 0.5s ease-out var(--rd, 0ms),
+    transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) var(--rd, 0ms);
+}
+[data-reveal].is-in {
+  opacity: 1;
+  transform: none;
+}
+/* v-pause: ekrandan tashqaridagi cheksiz animatsiyalar to'xtaydi */
+[data-offscreen],
+[data-offscreen] * {
+  animation-play-state: paused !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] { opacity: 1; transform: none; transition: none; }
+}

@@ -1,0 +1,91 @@
+{
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "hello": "Hi, I'm",
+    "roles": [
+      "Full-stack developer",
+      "TypeScript · JavaScript · Kotlin",
+      "Frontend + Backend",
+      "From Angular to Expo",
+      "NestJS · Jetpack Compose"
+    ],
+    "intro": "",
+    "cta": "View projects",
+    "contact": "Get in touch",
+    "available": "Available for new projects",
+    "statement": "From frontend to backend,\nfrom the web to Android and Linux.",
+    "drag": "Drag the globe"
+  },
+  "marquee": "From Uzbekistan",
+  "about": {
+    "title": "About me",
+    "text1": "I'm G'olibjon Khakimov, a full-stack developer from Uzbekistan. TypeScript, JavaScript and Kotlin are the languages I love most. I know frontend and backend through and through.",
+    "text2": "I work across their frameworks, runtimes and systems: from Angular to Expo, from NestJS to Jetpack Compose. I built Bun Island for GNOME, Winter Night for Fedora and Windows, and the Nasiya app in Kotlin.",
+    "stats": {
+      "languages": "programming languages",
+      "projects": "released projects",
+      "platforms": "platforms",
+      "frameworks": "frameworks and tools"
+    }
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "Three languages, their whole ecosystems",
+    "langs": "Languages",
+    "areas": {
+      "frontend": "Frontend",
+      "mobile": "Mobile",
+      "backend": "Backend",
+      "desktop": "Desktop",
+      "tools": "Runtimes and tools"
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Things I built and ship",
+    "all": "All",
+    "cats": {
+      "desktop": "Desktop",
+      "mobile": "Mobile"
+    },
+    "empty": "Nothing found",
+    "details": "Details",
+    "download": "Download",
+    "code": "Code",
+    "back": "Back",
+    "stack": "Tech stack",
+    "platforms": "Platforms",
+    "features": "Features",
+    "year": "Year",
+    "open": "Open source"
+  },
+  "contact": {
+    "title": "Contact",
+    "big": "Say hello",
+    "subtitle": "Have a project in mind? Let's work together!",
+    "name": "Your name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send",
+    "sending": "Sending...",
+    "success": "Thanks! Your message has been received.",
+    "errors": {
+      "name": "Name must be at least 2 characters",
+      "email": "Invalid email",
+      "message": "Message must be at least 10 characters"
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "built": "Built with Vue + TypeScript + Bun"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "back": "Back home"
+  }
+}

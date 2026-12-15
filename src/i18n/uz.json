@@ -1,0 +1,91 @@
+{
+  "nav": {
+    "about": "Men haqimda",
+    "skills": "Ko'nikmalar",
+    "projects": "Loyihalar",
+    "contact": "Aloqa"
+  },
+  "hero": {
+    "hello": "Salom, men",
+    "roles": [
+      "Full-stack dasturchi",
+      "TypeScript · JavaScript · Kotlin",
+      "Frontend + Backend",
+      "Angular'dan Expo'gacha",
+      "NestJS · Jetpack Compose"
+    ],
+    "intro": "",
+    "cta": "Loyihalarni ko'rish",
+    "contact": "Bog'lanish",
+    "available": "Yangi loyihalar uchun ochiqman",
+    "statement": "Frontend'dan backend'gacha,\nveb'dan Android va Linux'gacha.",
+    "drag": "Globusni aylantiring"
+  },
+  "marquee": "O'zbekistondan",
+  "about": {
+    "title": "Men haqimda",
+    "text1": "Men G'olibjon Khakimov — O'zbekistonlik full-stack dasturchiman. TypeScript, JavaScript va Kotlin — eng sevimli tillarim. Frontend va backendni to'liq tushunaman va bilaman.",
+    "text2": "Bu tillarning frameworklari, runtime'lari va tizimlari bilan ishlayman: Angular'dan Expo'gacha, NestJS'dan Jetpack Compose'gacha. GNOME uchun Bun Island, Fedora va Windows uchun Winter Night hamda Kotlin'da Nasiya ilovasini yaratganman.",
+    "stats": {
+      "languages": "dasturlash tili",
+      "projects": "chiqarilgan loyiha",
+      "platforms": "platforma",
+      "frameworks": "framework va vosita"
+    }
+  },
+  "skills": {
+    "title": "Ko'nikmalar",
+    "subtitle": "Uchta til, barcha ekotizimlari",
+    "langs": "Tillar",
+    "areas": {
+      "frontend": "Frontend",
+      "mobile": "Mobil",
+      "backend": "Backend",
+      "desktop": "Desktop",
+      "tools": "Runtime va vositalar"
+    }
+  },
+  "projects": {
+    "title": "Loyihalar",
+    "subtitle": "Men yaratgan va tarqatayotgan ishlar",
+    "all": "Barchasi",
+    "cats": {
+      "desktop": "Desktop",
+      "mobile": "Mobil"
+    },
+    "empty": "Hech narsa topilmadi",
+    "details": "Batafsil",
+    "download": "Yuklab olish",
+    "code": "Kod",
+    "back": "Orqaga",
+    "stack": "Texnologiyalar",
+    "platforms": "Platformalar",
+    "features": "Imkoniyatlar",
+    "year": "Yil",
+    "open": "Open source"
+  },
+  "contact": {
+    "title": "Aloqa",
+    "big": "Salom deng",
+    "subtitle": "Loyihangiz bormi? Keling, birga ishlaymiz!",
+    "name": "Ismingiz",
+    "email": "Email",
+    "message": "Xabar",
+    "send": "Yuborish",
+    "sending": "Yuborilmoqda...",
+    "success": "Rahmat! Xabaringiz qabul qilindi.",
+    "errors": {
+      "name": "Ism kamida 2 ta belgidan iborat bo'lsin",
+      "email": "Email noto'g'ri",
+      "message": "Xabar kamida 10 ta belgidan iborat bo'lsin"
+    }
+  },
+  "footer": {
+    "rights": "Barcha huquqlar himoyalangan",
+    "built": "Vue + TypeScript + Bun bilan yaratilgan"
+  },
+  "notFound": {
+    "title": "Sahifa topilmadi",
+    "back": "Bosh sahifaga"
+  }
+}
