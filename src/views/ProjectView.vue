@@ -16,7 +16,7 @@ const l = useLocalized()
 const index = computed(() => projects.findIndex((p) => p.slug === props.slug))
 const project = computed(() => projects[index.value])
 const next = computed(() => projects[(index.value + 1) % projects.length])
-useTitle(computed(() => (project.value ? `${project.value.title} — Khakimov G'olibjon` : 'Portfolio')))
+useTitle(computed(() => (project.value ? `${project.value.title} — Aether-Portfolio` : 'Aether-Portfolio')))
 </script>
 
 <template>
